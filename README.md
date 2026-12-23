@@ -1,5 +1,7 @@
 # Reaction-QM
 
+> 這是 [Kangbeomgyu/Reaction-QM](https://github.com/Kangbeomgyu/Reaction-QM) 的複本，另外在 [`data/`](data/README.md) 附上 [Zenodo 資料集](https://doi.org/10.5281/zenodo.18551029)的 DFT 結構檔和反應清單。結構檔要先執行 `python data/restore.py` 還原。以下是作者的原文說明。
+
 Complementary codes for 'A Comprehensive Dataset of Chemical Reactions Covering Second and Third Row Elements with Million-Scale Quantum Chemical Calculations.'
 
 # Requirements
